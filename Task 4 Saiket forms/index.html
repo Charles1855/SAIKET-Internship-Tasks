@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Application Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Form Header -->
+        <header class="form-header">
+            <h1>Internship Application Form</h1>
+            <p>Apply for an internship opportunity with our organization</p>
+        </header>
+
+        <!-- Form -->
+        <form class="form-box" action="#" method="post" enctype="multipart/form-data">
+
+            <!-- Personal Information -->
+            <h2 class="section-title">Personal Information</h2>
+            <div class="row">
+                <div class="form-group">
+                    <label for="firstName">
+                        First Name <span class="required">*</span>
+                    </label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">
+                        Last Name <span class="required">*</span>
+                    </label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="email">
+                        Email Address <span class="required">*</span>
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">
+                        Phone Number <span class="required">*</span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="+265 XXX XXX XXX" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+                <div class="form-group">
+                    <label for="nationality">Nationality</label>
+                    <input type="text" id="nationality" name="nationality" placeholder="Enter your nationality">
+                </div>
+            </div>
+
+
+            <!-- Gender -->
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="male">
+                        Male
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="other">
+                        Other
+                    </label>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <h2 class="section-title">Education Information</h2>
+            <div class="form-group">
+                <label for="institution">
+                    Institution <span class="required">*</span>
+                </label>
+                <input type="text" id="institution" name="institution" placeholder="Enter your college or university"
+                    required>
+            </div>
+            <div class="row">
+                <div class="form-group">
+                    <label for="course">
+                        Course / Program <span class="required">*</span>
+                    </label>
+                    <input type="text" id="course" name="course" placeholder="e.g. Bachelor of Computer Science"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="year">
+                        Current Year of Study
+                    </label>
+                    <select id="year" name="year">
+                        <option value="">Select year</option>
+                        <option value="first">First Year</option>
+                        <option value="second">Second Year</option>
+                        <option value="third">Third Year</option>
+                        <option value="fourth">Fourth Year</option>
+                        <option value="fifth">Fifth Year</option>
+                    </select>
+                </div>
+            </div>
+
+
+            <!-- Internship Information -->
+            <h2 class="section-title">Internship Information</h2>
+            <div class="form-group">
+                <label for="department">
+                    Preferred Department <span class="required">*</span>
+                </label>
+                <select id="department" name="department" required>
+                    <option value="">Select a department</option>
+                    <option value="software">Software Development</option>
+                    <option value="web">Web Development</option>
+                    <option value="cybersecurity">Cybersecurity</option>
+                    <option value="networking">Networking</option>
+                    <option value="database">Database Management</option>
+                    <option value="data">Data Science</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="startDate">
+                    Preferred Start Date
+                </label>
+                <input type="date" id="startDate" name="startDate">
+            </div>
+
+            <!-- Skills -->
+            <div class="form-group">
+                <label>Technical Skills</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="html">
+                        HTML
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="css">
+                        CSS
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="javascript">
+                        JavaScript
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="python">
+                        Python
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="java">
+                        Java
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="skills[]" value="sql">
+                        SQL
+                    </label>
+                </div>
+            </div>
+
+            <!-- About Applicant -->
+            <h2 class="section-title">Additional Information</h2>
+            <div class="form-group">
+                <label for="message">
+                    Why are you interested in this internship?
+                    <span class="required">*</span>
+                </label>
+                <textarea id="message" name="message"
+                    placeholder="Tell us about your interests, goals and what you hope to learn..." required></textarea>
+            </div>
+
+            <!-- CV Upload -->
+            <div class="form-group">
+                <label for="cv">
+                    Upload CV
+                </label>
+                <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx">
+            </div>
+
+            <!-- Agreement -->
+            <div class="form-group">
+                <label class="checkbox-option">
+                    <input type="checkbox" id="agreement" name="agreement" required>
+                    I confirm that the information provided is accurate.
+                </label>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <button type="reset" class="reset-btn">
+                    Reset Form
+                </button>
+                <button type="submit" class="submit-btn">
+                    Submit Application
+                </button>
+            </div>
+
+            <div class="note">
+                <strong>Note:</strong>
+                Fields marked with <span class="required">*</span>
+                are required.
+            </div>
+        </form>
+
+        <footer>
+            <p>Internship Application System &copy; 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

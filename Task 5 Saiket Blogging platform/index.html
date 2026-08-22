@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InkSpace | Professional Publishing Platform</title>
+  <!-- Google Fonts: Inter for UI, Merriweather for Editorial Reading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Formal Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="#">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+            <path d="M2 2l7.586 7.586"></path>
+            <circle cx="11" cy="11" r="2"></circle>
+          </svg>
+        </div>
+        <span>Ink</span>Space
+      </a>
+      <nav class="main-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#postsGrid" class="nav-link">Articles</a>
+        <a href="#create" class="nav-link">Write Article</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#create" class="btn primary small">+ New Article</a>
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span class="theme-icon">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="container main-layout">
+    <!-- Hero Container Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <span class="badge-headline">EDITORIAL &amp; PUBLISHING</span>
+        <h1>Knowledge Shared.<br><span class="highlight">Perspectives Elevated.</span></h1>
+        <p class="hero-description">A formal publishing platform designed for clear writing, structured articles, and
+          thoughtful technical insights.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#create">Create New Post</a>
+          <a class="btn secondary" href="#postsGrid">Browse Journal</a>
+        </div>
+      </div>
+
+      <div class="hero-stats-container">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number" id="heroTotalPosts">0</span>
+            <span class="stat-label">Published Posts</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">4</span>
+            <span class="stat-label">Categories</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">Client Side</span>
+            <span class="stat-label">LocalStorage Persistence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toolbar Filter Container -->
+    <section class="toolbar-container">
+      <div class="toolbar-header">
+        <h2>Articles Journal</h2>
+        <p id="postCount" class="post-count-badge">0 articles</p>
+      </div>
+      <div class="toolbar-controls">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search articles by keyword...">
+        </div>
+        <div class="select-wrapper">
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Technology">Technology</option>
+            <option value="Education">Education</option>
+            <option value="Lifestyle">Lifestyle</option>
+            <option value="Cybersecurity">Cybersecurity</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Posts Grid Feed Container -->
+    <section id="postsGrid" class="posts-grid-container" aria-live="polite"></section>
+
+    <!-- Editor Form Container -->
+    <section id="create" class="editor-section-container">
+      <div class="container-card editor-card-wrapper">
+        <div class="editor-card-header">
+          <div>
+            <span class="badge-headline">ARTICLE WRITER</span>
+            <h2 id="editorTitle">Publish a new article</h2>
+          </div>
+          <button id="cancelEdit" class="btn ghost small hidden">Cancel editing</button>
+        </div>
+
+        <form id="postForm" class="editor-form">
+          <input type="hidden" id="postId">
+
+          <div class="form-grid-three">
+            <div class="form-group">
+              <label for="title">Article Title <span class="required">*</span></label>
+              <input id="title" required maxlength="120" placeholder="e.g. Modern Strategies for Web Performance">
+            </div>
+
+            <div class="form-group">
+              <label for="category">Category <span class="required">*</span></label>
+              <select id="category" required>
+                <option value="Technology">Technology</option>
+                <option value="Education">Education</option>
+                <option value="Lifestyle">Lifestyle</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="author">Author Name</label>
+              <input id="author" maxlength="60" placeholder="e.g. Jane Doe (Default: Anonymous)">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="excerpt">Brief Summary / Excerpt</label>
+            <input id="excerpt" maxlength="220" placeholder="A concise 1-2 sentence overview of your article">
+          </div>
+
+          <div class="form-group">
+            <label for="content">Full Article Content <span class="required">*</span></label>
+            <textarea id="content" required rows="10"
+              placeholder="Write your full article here. Clear paragraphs enhance readability."></textarea>
+          </div>
+
+          <div class="editor-footer">
+            <div class="action-buttons">
+              <button class="btn primary" type="submit" id="saveBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Publish Article
+              </button>
+              <button class="btn ghost" type="button" id="clearBtn">Clear Fields</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Comprehensive Platform Overview Container -->
+    <section id="about" class="about-section-container">
+      <div class="container-card about-card">
+        <div class="about-header">
+          <span class="badge-headline">PLATFORM OVERVIEW &amp; MISSION</span>
+          <h2>Empowering Ideas Through Clean, Modern Publishing</h2>
+          <p class="about-lead">
+            InkSpace is an executive blog publishing platform engineered to deliver a distraction-free environment for
+            writers, developers, and thinkers. Built with native web standards, InkSpace focuses on speed, editorial
+            readability, privacy, and seamless content persistence.
+          </p>
+        </div>
+
+        <!-- Highlights & Key Capabilities Grid -->
+        <div class="about-features-grid">
+          <div class="about-feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Lightning-Fast Performance</h3>
+            <p>Zero heavy external frameworks. Built using native HTML5, modular CSS variables, and lightweight ES6
+              JavaScript for instant page renders and minimal resource usage.</p>
+          </div>
+
+          <div class="about-feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </div>
+            <h3>Dynamic Theme Engine</h3>
+            <p>Seamlessly toggle between refined dark and light modes with adaptive contrast ratios, custom color
+              tokens, and smooth CSS transitions.</p>
+          </div>
+
+          <div class="about-feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Local Data Sovereignty</h3>
+            <p>Your content stays under your control. Articles, edits, and preferences are saved instantly to browser
+              <code>localStorage</code> with complete offline access.</p>
+          </div>
+
+          <div class="about-feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>Rich Categorization &amp; Search</h3>
+            <p>Filter through Technology, Education, Lifestyle, and Cybersecurity topics with instant keyword search and
+              automated reading time calculations.</p>
+          </div>
+        </div>
+
+        <!-- Technical Specs & Standards -->
+        <div class="about-specs-wrapper">
+          <div class="about-specs-content">
+            <span class="badge-headline">TECHNICAL SPECIFICATIONS</span>
+            <h2>Engineered for Modern Web Browsers</h2>
+            <p>InkSpace adheres strictly to W3C standards and accessibility best practices (WCAG 2.1), providing high
+              editorial clarity across all viewports.</p>
+
+            <ul class="specs-list">
+              <li>
+                <span class="spec-check">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Semantic HTML5 Markup</strong>
+                  <p>Utilizes structured sectioning elements, accessible landmark roles, and responsive modal dialogues.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="spec-check">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Modern CSS Architecture</strong>
+                  <p>Employs CSS custom properties, Flexbox &amp; Grid sub-layouts, glassmorphic UI elements, and
+                    compliant typography rules.</p>
+                </div>
+              </li>
+              <li>
+                <span class="spec-check">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Vanilla ES6+ JavaScript Logic</strong>
+                  <p>Clean event-driven code powering full CRUD operations, modal interactions, search filters, and
+                    persistent state management.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="about-stat-box">
+              <span class="stat-value">100%</span>
+              <span class="stat-name">Client-Side Engine</span>
+            </div>
+            <div class="about-stat-box">
+              <span class="stat-value">0 KB</span>
+              <span class="stat-name">External JS Overhead</span>
+            </div>
+            <div class="about-stat-box">
+              <span class="stat-value">&lt; 50ms</span>
+              <span class="stat-name">Local State Sync</span>
+            </div>
+            <div class="about-stat-box">
+              <span class="stat-value">WCAG</span>
+              <span class="stat-name">Accessible Palette</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Philosophy Banner -->
+        <div class="about-philosophy-card">
+          <div class="philosophy-quote-mark">“</div>
+          <blockquote>
+            Great publishing isn't about bloated frameworks or aggressive tracking—it's about presenting high-quality
+            content in an elegant, responsive, and distraction-free interface.
+          </blockquote>
+          <div class="philosophy-author">— The InkSpace Editorial &amp; Engineering Team</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Formal Article Viewer Modal Container -->
+  <div id="postModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-container-card">
+      <button id="closeModalBtn" class="modal-close-icon" aria-label="Close article reader">&times;</button>
+      <div class="modal-header-meta">
+        <span id="modalCategory" class="badge">Category</span>
+        <span id="modalDate" class="meta-item">Date</span>
+        <span id="modalReadTime" class="meta-item">Read time</span>
+      </div>
+      <h1 id="modalTitle" class="modal-article-title">Article Title</h1>
+      <div class="modal-author-bar">
+        <div class="author-avatar" id="modalAvatar">A</div>
+        <div>
+          <div id="modalAuthor" class="author-name">Author Name</div>
+          <div class="author-role">Contributor</div>
+        </div>
+      </div>
+      <div id="modalExcerpt" class="modal-article-excerpt">Article summary excerpt goes here...</div>
+      <hr class="modal-divider">
+      <div id="modalContent" class="modal-article-content">Full article content rendering area...</div>
+      <div class="modal-footer-actions">
+        <button id="modalEditBtn" class="btn secondary small">Edit Article</button>
+        <button id="modalDeleteBtn" class="btn danger small">Delete Article</button>
+        <button id="modalCloseBtnBottom" class="btn ghost small">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

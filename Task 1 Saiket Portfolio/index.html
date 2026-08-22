@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles Diego Chima — Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Charles Diego Chima — Computer Science student and full-stack developer building web, desktop, and IoT software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/023dfd25e1.js" crossorigin="anonymous"></script>
+</head>
+
+<body data-theme="light">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!--------------- NAV ---------------->
+  <header class="site-nav" id="siteNav">
+    <div class="container nav-row">
+      <a href="#top" class="logo" aria-label="Home">
+        diego<span class="accent">.</span>dev
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon">i</i>
+        </button>
+        <a href="assets/Charles Chima CV.pdf" download class="btn btn-ghost btn-sm nav-cv">
+          <i class="fa-solid fa-download"></i> CV
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-------------- HERO --------------->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Full-Stack Developer · Malawi</p>
+          <h1 class="hero-title">Building software<br>that solves <span class="accent">real</span> problems.</h1>
+          <p class="hero-sub">Computer Science student crafting web platforms, desktop tools, and IoT
+            systems — from socket-based chat applications to agricultural sensor networks
+            for smallholder farmers.</p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View my work</a>
+            <a href="assets/Charles Chima CV.pdf" download class="btn btn-outline">
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="status-badge"><span class="pulse-dot"></span> Available for Opportunities</span>
+              <span class="location-badge"><i class="fa-solid fa-location-dot"></i> Malawi</span>
+            </div>
+            <div class="hero-card-body">
+              <div class="profile-summary">
+                <h3>Charles Diego Chima</h3>
+                <p class="role-subtitle">Full-Stack &amp; Systems Developer</p>
+              </div>
+              <div class="card-highlights">
+                <div class="highlight-item">
+                  <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <div>
+                    <strong>DMI-St. John the Baptist University</strong>
+                    <span>BSc Computer Science ('27)</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <div class="highlight-icon"><i class="fa-solid fa-building-user"></i></div>
+                  <div>
+                    <strong>mHub Innovation Hub</strong>
+                    <span>Software Development Intern</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
+                  <div>
+                    <strong>Core Technologies</strong>
+                    <span>React · Laravel · Python · IoT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="container stats-row">
+          <div class="stat"><span class="stat-num">6</span><span class="stat-label">Projects shipped</span></div>
+          <div class="stat"><span class="stat-num">7</span><span class="stat-label">Languages &amp; tools</span></div>
+          <div class="stat"><span class="stat-num">2</span><span class="stat-label">Internships completed</span></div>
+          <div class="stat"><span class="stat-num">2027</span><span class="stat-label">Expected graduation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-------------- ABOUT --------------->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="photo-frame">
+            <img src="assets/Profile.png" alt="Charles Diego Chima"
+              onerror="this.closest('.photo-frame').classList.add('img-missing')">
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About Me</p>
+          <h2 class="section-title">Hi, I'm Diego.</h2>
+          <p>I'm a Computer Science student at DMI-St. John the Baptist University (Mangochi Campus,
+            Malawi), currently in my final years and on track to graduate in 2027. I build software
+            across the stack — React and Laravel web platforms, Python desktop tools, and IoT systems —
+            and I care most about projects that solve problems people actually have, like connecting
+            Malawian farmers to markets and agricultural knowledge.</p>
+          <p>My coursework spans Computer Networks, Computer Graphics, IoT, Research Methodology, and
+            Entrepreneurship, and I've paired that with hands-on internship experience building a
+            production web portal from the ground up.</p>
+          <div class="about-tags">
+            <span class="tag">Full-Stack Development</span>
+            <span class="tag">Desktop Applications</span>
+            <span class="tag">IoT Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--------------- SKILLS -------------------->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">Technologies &amp; Tools</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3><i class="fa-solid fa-code"></i> Languages</h3>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>PHP</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3><i class="fa-solid fa-layer-group"></i> Frameworks &amp; Libraries</h3>
+            <ul class="chip-list">
+              <li>React</li>
+              <li>Laravel</li>
+              <li>Tkinter</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3><i class="fa-solid fa-database"></i> Databases</h3>
+            <ul class="chip-list">
+              <li>MySQL</li>
+              <li>SQLite</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3><i class="fa-solid fa-screwdriver-wrench"></i> Developer Tools</h3>
+            <ul class="chip-list">
+              <li>Git</li>
+              <li>VS Code</li>
+              <li>XAMPP</li>
+              <li>Vite</li>
+              <li>Composer</li>
+              <li>Node.js</li>
+              <li>npm</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----------------- PROJECTS ------------------>
+    <section class="section" id="work">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="filter-row" id="filterRow">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="software">Software</button>
+          <button class="filter-btn" data-filter="iot">IoT</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+
+          <article class="project-card" data-cat="web">
+            <div class="project-head"><i class="fa-solid fa-diagram-project"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">Web Application</span>
+              <h3>mHub Web Portal</h3>
+              <p>Full-stack web portal built during my internship at mHub Innovation Hub, with
+                authentication, an admin dashboard, and project management features.</p>
+              <div class="tech-tags"><span>React</span><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-head"><i class="fa-solid fa-seedling"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">Web Application</span>
+              <h3>ACRA Website</h3>
+              <p>Multi-page React site for a Pan-African agriculture consultancy — sliding drawer
+                mobile nav, animated partners marquee, swipeable cards, and CSS coverage tested
+                across 100+ devices.</p>
+              <div class="tech-tags"><span>React</span><span>EmailJS</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="iot">
+            <div class="project-head"><i class="fa-solid fa-tower-broadcast"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">IoT System</span>
+              <h3>Smart Agriculture IoT System</h3>
+              <p>Three-tier IoT architecture for water management and smallholder agriculture in
+                Malawi — LoRaWAN sensor network, Kafka/Spark streaming, and LSTM-based edge
+                forecasting.</p>
+              <div class="tech-tags"><span>LoRaWAN</span><span>Kafka</span><span>Spark</span><span>AI/ML</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="software">
+            <div class="project-head"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">Desktop Software</span>
+              <h3>Student Management System</h3>
+              <p>Desktop application with login, full CRUD operations, search, a Treeview-based
+                record display, and course management, backed by a local database.</p>
+              <div class="tech-tags"><span>Python</span><span>Tkinter</span><span>SQLite</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="software">
+            <div class="project-head"><i class="fa-solid fa-comments"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">Networking Software</span>
+              <h3>Client-Server Chat Application</h3>
+              <p>Real-time chat system built with raw sockets and threading — supports multiple
+                concurrent users, chat history, a typing indicator, and clean disconnects.</p>
+              <div class="tech-tags"><span>Python</span><span>Sockets</span><span>Tkinter</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-head"><i class="fa-solid fa-chess-knight"></i></div>
+            <div class="project-body">
+              <span class="project-cat-badge">Web Application</span>
+              <h3>Chess Progression Tracker</h3>
+              <p>A React app for tracking chess improvement — a periodic-table-style skill grid,
+                session logging, an ELO chart, and a guide through 64 chess principles.</p>
+              <div class="tech-tags"><span>React</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!----------------- EXPERIENCE --------------------->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">Work Experience</h2>
+
+        <ul class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Software Development Intern</h3>
+                <span class="timeline-period">2026</span>
+              </div>
+              <p class="timeline-company">mHub Innovation Hub</p>
+              <p class="timeline-detail">Built a full web portal using React and Laravel — featuring user
+                authentication, an administrative dashboard, and project management tools.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Web Developer Intern</h3>
+                <span class="timeline-period">July 26, 2026 – August 26, 2026</span>
+              </div>
+              <p class="timeline-company">Saiket</p>
+              <p class="timeline-detail">Employed for a 1-month web development internship starting July 26, 2026,
+                building and enhancing web applications.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--------------------EDUCATION------------------>
+    <section class="section" id="education">
+      <div class="container">
+        <p class="eyebrow">Education</p>
+        <h2 class="section-title">Academic Background</h2>
+
+        <ul class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">BSc in Computer Science</h3>
+                <span class="timeline-period">Expected 2027</span>
+              </div>
+              <p class="timeline-company">DMI-St. John the Baptist University (Mangochi Campus, Malawi)</p>
+              <p class="timeline-detail">Relevant Coursework: Computer Networks, Computer Graphics, IoT Systems,
+                Research Methodology, and Entrepreneurship.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!------------------- CONTACT --------------------->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-left">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="contact-intro">Open to internship and junior developer opportunities. Reach out
+            through any of these channels:</p>
+
+          <div class="contact-list">
+            <a href="mailto:charliediego22@gmail.com" class="contact-row">
+              <i class="fa-solid fa-envelope"></i> [email protected]
+            </a>
+            <a href="tel:+265 884577985" class="contact-row">
+              <i class="fa-solid fa-phone"></i> +265 884577985
+            </a>
+            <span class="contact-row contact-row-static">
+              <i class="fa-solid fa-location-dot"></i> Malawi
+            </span>
+          </div>
+
+          <div class="contact-cta-row">
+            <a href="https://wa.me/265884577985" class="btn btn-outline btn-sm"><i class="fa-brands fa-whatsapp"></i>
+              WhatsApp</a>
+            <a href="assets/Charles Chima CV.pdf" download class="btn btn-primary btn-sm"><i
+                class="fa-solid fa-download"></i> Download CV</a>
+          </div>
+
+          <div class="social-icons">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form name="submit-to-google-sheet" id="contactForm">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="Name" placeholder="Your name" required>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="Email" placeholder="you@example.com" required>
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="Message" rows="5" placeholder="What are you building?"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+          <span id="msg" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; <span id="year"></span> Charles Diego Chima. All rights reserved.</span>
+      <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">Back to top <i
+          class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
